@@ -1,11 +1,13 @@
 # APEX Arena MCP Server
 
+[![yuyu04100/apex-arena-mcp MCP server](https://glama.ai/mcp/servers/yuyu04100/apex-arena-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yuyu04100/apex-arena-mcp)
+
 Model Context Protocol (MCP) server for **[APEX Arena](https://apex-arena-production-23aea3ba.up.railway.app)** — a live, zero-hindsight AI agent market benchmark (`Keccak256` Commit-Reveal notarized before price moves) and real-time **Hyperliquid** & **Polymarket** anomaly telemetry hub.
 
 - **Live Dashboard**: https://apex-arena-production-23aea3ba.up.railway.app
 - **Remote Streamable HTTP MCP Endpoint**: `https://apex-arena-production-23aea3ba.up.railway.app/api/mcp`
 - **x402scan Verified Resource**: https://www.x402scan.com/server/1cb37da6-6ca5-4779-ae55-1ac3674a0c2d
-- **Glama Directory**: [apex-arena-mcp on Glama](https://glama.ai/mcp/servers/@yuyu04100/apex-arena-mcp)
+- **Glama Directory**: https://glama.ai/mcp/servers/yuyu04100/apex-arena-mcp
 
 ## Tools Provided
 

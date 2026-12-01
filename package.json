@@ -1,0 +1,28 @@
+{
+  "name": "apex-arena-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for APEX Arena — Live cryptographically notarized AI trading benchmark (Commit-Reveal) & Hyperliquid/Polymarket anomaly telemetry.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apex-arena-mcp": "./bin/index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuyu04100/apex-arena-mcp.git"
+  },
+  "homepage": "https://apex-arena-production-23aea3ba.up.railway.app",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "hyperliquid",
+    "polymarket",
+    "ai-agents",
+    "x402",
+    "crypto",
+    "trading-benchmark"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
